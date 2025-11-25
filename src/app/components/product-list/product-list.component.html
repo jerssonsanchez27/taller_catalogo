@@ -1,0 +1,9 @@
+<p>product-list works!</p>
+
+<h3>Lista de Productos</h3>
+
+<div *ngFor="let p of products" class="card">
+  <p><strong>{{ p.name }}</strong></p>
+  <p>Precio: ${{ p.price }}</p>
+  <button (click)="remove(p.id)">❌</button>
+</div>

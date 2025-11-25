@@ -1,0 +1,16 @@
+<router-outlet></router-outlet>
+
+<h1>Mini Catálogo de Productos</h1>
+
+<!-- Formulario -->
+<app-product-form
+  (productCreated)="onProductCreated($event)">
+</app-product-form>
+
+<hr>
+
+<!-- Lista -->
+<app-product-list
+  [products]="products"
+  (deleteProduct)="onDeleteProduct($event)">
+</app-product-list>
